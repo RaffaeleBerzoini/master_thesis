@@ -1,0 +1,50 @@
+EPOCHS = 300
+TIME_STEPS = 64
+BATCH_SIZE = 6
+IMG_SIZE = (128, 128)
+STEP_SIZE = 20
+GAMMA = 0.6
+INITIAL_LR = 0.004
+OFFSET_TRAIN = 147
+OFFSET_TEST = 28
+liver_w = 1.2
+bladder_w = 2.2
+lungs_w = 1
+kidneys_w = 1.9
+bones_w = 1
+------------------------------
+Global Dice:
+Mean on slices: 87.75 +- 7.31
+Weighted Mean on organs: 89.86 +- 0.01
+------------------------------
+Organs Dices:
+Liver: 90.02 +- 0.01
+Bladder: 68.55 +- 0.02
+Lungs: 93.50 +- 0.01
+Kidneys: 77.61 +- 0.01
+Bones: 90.12 +- 0.00
+------------------------------
+------------------------------
+Global Dice:
+Mean on slices: 87.75 +- 7.31
+Weighted Mean on organs: 89.86 +- 0.01
+------------------------------
+Organs Dices:
+Liver: 90.02 +- 0.01
+Bladder: 68.55 +- 0.02
+Lungs: 93.50 +- 0.01
+Kidneys: 77.61 +- 0.01
+Bones: 90.12 +- 0.00
+------------------------------
+------------------------------
+Global Dice:
+Mean on slices: 87.75 +- 7.31
+Weighted Mean on organs: 89.86 +- 0.01
+------------------------------
+Organs Dices:
+Liver: 90.02 +- 0.01
+Bladder: 68.55 +- 0.02
+Lungs: 93.50 +- 0.01
+Kidneys: 77.61 +- 0.01
+Bones: 90.12 +- 0.00
+------------------------------
